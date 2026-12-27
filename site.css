@@ -121,3 +121,7 @@ dl{grid-template-columns:1fr;gap:0;margin-top:3rem}dt{margin-top:.8rem}
 .calm .in{grid-template-columns:1fr;gap:1.5rem}.calm img{order:2}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.g{transition:none}}
+.brand{display:flex;align-items:center;gap:.55rem}
+.brand img{width:40px;height:40px}
+@media(max-width:52rem){.brand{gap:.35rem}.brand img{width:30px;height:30px}}
+@media(max-width:30rem){.brand{white-space:normal;width:min-content;line-height:.95;font-size:1.1rem}.brand img{width:34px;height:34px}}
