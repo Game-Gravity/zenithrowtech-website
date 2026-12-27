@@ -26,6 +26,6 @@ dt{color:var(--muted)}
 dd{margin:0}
 footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
 .policy h2{font-size:1.3rem;margin-top:2rem}
-.policy{padding:3rem 0}
+.policy{padding:3rem 1.5rem}
 .policy p,.policy li{max-width:40rem}
 @media(max-width:34rem){.hero::after,.hero::before{display:none}h1{margin-right:0}dl{grid-template-columns:1fr;gap:0}dt{margin-top:.75rem}}
